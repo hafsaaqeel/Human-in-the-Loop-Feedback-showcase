@@ -4,10 +4,10 @@ A research prototype exploring **human-in-the-loop control** for a lower-limb re
 device: a patient reports how a session felt through a touchscreen app, and a rule-based
 optimizer on the server side adjusts the device's parameters for the next session in response.
 
-> This was built as part of a university research project. The source code is kept in a
-> private repository (research/IP considerations); this page describes the system design,
-> my role, and the technical decisions behind it. Happy to walk through the code directly —
-> just reach out.
+> This was built as part of a research project at Friedrich-Alexander-Universität
+> Erlangen-Nürnberg (FAU). The source code is kept in a private repository (research/IP
+> considerations); this page describes the system design, my role, and the technical
+> decisions behind it. Happy to walk through the code directly — just reach out.
 
 ---
 
