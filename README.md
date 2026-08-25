@@ -58,8 +58,6 @@ active user-facing flow today.
 
 ## Why it's structured this way
 
-A few decisions I'd call out if asked in an interview:
-
 - **Reads and writes are asymmetric on purpose.** Reads always hit local SQLite; writes go
   local-then-remote. That one rule keeps the UI responsive regardless of network conditions,
   at the cost of local/server data briefly diverging , an explicit, documented tradeoff
